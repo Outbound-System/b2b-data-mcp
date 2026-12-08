@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "outbound-system": {
+      "type": "http",
+      "url": "https://api.data.outboundsystem.com/mcp"
+    }
+  }
+}

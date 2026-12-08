@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "outbound-system": {
+      "url": "https://api.data.outboundsystem.com/mcp"
+    }
+  }
+}

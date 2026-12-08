@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Outbound-System/b2b-data-mcp",
+  "title": "Outbound System Unlimited B2B Data",
+  "description": "Unlimited B2B contact database MCP: 424.5M+ contacts, 75.5M verified emails, 50.8M mobile phones.",
+  "websiteUrl": "https://outboundsystem.com/unlimited-b2b-data",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/Outbound-System/b2b-data-mcp/main/assets/logo-400.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "400x400"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/Outbound-System/b2b-data-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.data.outboundsystem.com/mcp"
+    }
+  ]
+}
