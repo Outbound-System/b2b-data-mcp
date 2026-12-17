@@ -3,6 +3,8 @@
 </p>
 
 <h1 align="center">Outbound System — Unlimited B2B Data MCP Server</h1>
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-outbound-system-b2b-data-mcp-1f723ca7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-outbound-system-b2b-data-mcp-1f723ca7)
+
 
 <p align="center">
   Hosted remote <strong>Model Context Protocol (MCP)</strong> server (Streamable HTTP + OAuth 2.1) for searching, sizing, and enriching <strong>424.5M+ active B2B contacts</strong>, <strong>27.7M+ companies</strong>, <strong>75.5M+ 90-day verified work emails</strong>, and <strong>50.8M mobile &amp; direct phone numbers</strong> directly inside Claude, ChatGPT, Cursor, VS Code, Windsurf, and Cline.
